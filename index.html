@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grading System</title>
+    <link rel="stylesheet" href="grading-styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Grade Check</h1>
+            <p>Get instant feedback on your performance</p>
+        </div>
+
+        <div class="input-section">
+            <label for="score">Enter Your Score</label>
+            <input type="number" placeholder="0 - 100" id="score" min="0" max="100">
+        </div>
+
+        <div class="button-wrapper">
+            <button onclick="check()">Check Results</button>
+        </div>
+
+        <div id="display" class="result-display empty-state">
+            <div class="grade-message empty-state">Enter your score above to see your grade</div>
+        </div>
+    </div>
+
+    <script src="grading-script.js"></script>
+</body>
+
+</html>

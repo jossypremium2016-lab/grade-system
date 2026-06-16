@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e8ba3 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+    padding: 50px;
+    max-width: 480px;
+    width: 100%;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    color: #1e3c72;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.header p {
+    color: #7e8ba3;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.input-section {
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    color: #1e3c72;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 15px 18px;
+    border: 2px solid #e0e6f2;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #2a5298;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(42, 82, 152, 0.1);
+}
+
+input[type="number"]::placeholder {
+    color: #a0aec0;
+}
+
+.button-wrapper {
+    margin-bottom: 35px;
+}
+
+button {
+    width: 100%;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 20px rgba(42, 82, 152, 0.25);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(42, 82, 152, 0.35);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.result-display {
+    background: #f8fafc;
+    border-radius: 15px;
+    padding: 30px;
+    border-left: 5px solid #e0e6f2;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.result-display.active {
+    background: white;
+    border-left-color: #2a5298;
+    box-shadow: 0 8px 20px rgba(42, 82, 152, 0.1);
+}
+
+.grade-message {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.grade-score {
+    display: inline-block;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.grade-label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.grade-feedback {
+    font-size: 14px;
+    margin-top: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+/* Grade Colors */
+.failed {
+    color: #e53e3e;
+    border-left-color: #e53e3e;
+}
+
+.failed .grade-score {
+    color: #e53e3e;
+}
+
+.failed .grade-label {
+    color: #e53e3e;
+}
+
+.needs-improvement {
+    color: #ed8936;
+    border-left-color: #ed8936;
+}
+
+.needs-improvement .grade-score {
+    color: #ed8936;
+}
+
+.needs-improvement .grade-label {
+    color: #ed8936;
+}
+
+.satisfactory {
+    color: #d69e2e;
+    border-left-color: #d69e2e;
+}
+
+.satisfactory .grade-score {
+    color: #d69e2e;
+}
+
+.satisfactory .grade-label {
+    color: #d69e2e;
+}
+
+.good {
+    color: #38a169;
+    border-left-color: #38a169;
+}
+
+.good .grade-score {
+    color: #38a169;
+}
+
+.good .grade-label {
+    color: #38a169;
+}
+
+.excellent {
+    color: #1e3a8a;
+    border-left-color: #1e3a8a;
+}
+
+.excellent .grade-score {
+    color: #1e3a8a;
+}
+
+.excellent .grade-label {
+    color: #1e3a8a;
+}
+
+.empty-state {
+    color: #a0aec0;
+    font-size: 15px;
+    font-weight: 500;
+    font-style: italic;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .grade-score {
+        font-size: 40px;
+    }
+
+    .result-display {
+        padding: 20px;
+        min-height: 100px;
+    }
+}
